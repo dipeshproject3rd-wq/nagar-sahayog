@@ -17,7 +17,7 @@ class GoogleLoginTest extends TestCase
 
     private function fakeGoogle(string $email, bool $verified = true, string $id = 'google-123'): void
     {
-        $googleUser = (new GoogleUser())
+        $googleUser = (new GoogleUser)
             ->setRaw(['sub' => $id, 'email' => $email, 'email_verified' => $verified])
             ->map(['id' => $id, 'name' => 'Sita Rai', 'email' => $email]);
 

@@ -70,10 +70,10 @@ final class PerceptualHasher
     private function implementation(string $algorithm): Implementation
     {
         return match ($algorithm) {
-            'difference' => new DifferenceHash(),
-            'perceptual' => new PerceptualHash(),
-            'average' => new AverageHash(),
-            'block' => new BlockHash(),
+            'difference' => new DifferenceHash,
+            'perceptual' => new PerceptualHash,
+            'average' => new AverageHash,
+            'block' => new BlockHash,
             default => throw new InvalidArgumentException("Unknown hash algorithm [{$algorithm}]."),
         };
     }

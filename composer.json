@@ -6,7 +6,7 @@
     "keywords": ["laravel", "framework"],
     "license": "MIT",
     "require": {
-        "php": "^8.3",
+        "php": "^8.4",
         "intervention/image": "3.11",
         "jenssegers/imagehash": "^0.11.0",
         "laravel/fortify": "^1.45",

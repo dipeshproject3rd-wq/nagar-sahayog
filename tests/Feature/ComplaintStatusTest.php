@@ -19,9 +19,9 @@ class ComplaintStatusTest extends TestCase
 
     public function test_staff_cannot_reject_and_nobody_picks_duplicate_by_hand(): void
     {
-        $staff = new User();
+        $staff = new User;
         $staff->role = UserRole::Staff;
-        $admin = new User();
+        $admin = new User;
         $admin->role = UserRole::Admin;
 
         $this->assertNotContains(ComplaintStatus::Rejected, ComplaintStatus::Pending->transitionsFor($staff));
