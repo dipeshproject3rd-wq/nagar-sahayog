@@ -71,7 +71,7 @@ class GoogleController extends Controller
             'email_verified_at' => $user->email_verified_at ?? now(), // Google already verified the email
         ])->save();
 
-        Auth::login($user, remember: true);
+        Auth::login($user);
         $request->session()->regenerate();
 
         return redirect()->intended(route('dashboard'));

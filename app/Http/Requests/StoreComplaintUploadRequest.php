@@ -17,7 +17,7 @@ class StoreComplaintUploadRequest extends FormRequest
             'photo' => [
                 'required', 'file', 'image', 'mimes:jpg,jpeg,png,webp',
                 'max:'.(int) config('nagar.uploads.max_kb'),
-                'dimensions:min_width=200,min_height=200',
+                'dimensions:min_width=200,min_height=200,max_width=8000,max_height=8000',
             ],
         ];
     }
@@ -29,7 +29,7 @@ class StoreComplaintUploadRequest extends FormRequest
             'photo.image' => 'The file must be a photo.',
             'photo.mimes' => 'Please upload a JPG, PNG or WebP photo.',
             'photo.max' => 'The photo is too large (maximum :max KB).',
-            'photo.dimensions' => 'The photo is too small. Please use a clearer photo.',
+            'photo.dimensions' => 'Please use a normal phone photo (between 200 and 8000 pixels on each side).',
         ];
     }
 }

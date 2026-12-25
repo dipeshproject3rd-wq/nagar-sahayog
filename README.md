@@ -140,7 +140,7 @@ sys_temp_dir = "C:\php-tmp"
 ## Installation (Windows)
 
 ```powershell
-git clone https://github.com/YOUR-USERNAME/nagar-sahayog.git
+git clone https://github.com/dipeshproject3rd-wq/nagar-sahayog.git
 cd nagar-sahayog
 
 composer install
