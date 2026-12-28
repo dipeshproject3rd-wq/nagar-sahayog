@@ -67,7 +67,7 @@ Every status change and assignment is recorded with **who**, **when** and an opt
 
 | Layer | Technology |
 |---|---|
-| Language | PHP 8.3+ (developed on 8.5) |
+| Language | PHP 8.4.1 or newer (developed on 8.5) |
 | Framework | Laravel 13 |
 | Database | MySQL 8 / MariaDB (XAMPP for local development) |
 | Authentication | Laravel Fortify (custom Blade views) + Laravel Socialite (Google) |
@@ -117,13 +117,13 @@ Browser                                         Server
 
 ## Requirements
 
-- PHP **8.3 or newer** with the extensions `exif`, `gd`, `fileinfo`, `mbstring`, `pdo_mysql`, `openssl`, `intl`, `bcmath`, `zip`
+- PHP **8.4.1 or newer** with the extensions `exif`, `gd`, `fileinfo`, `mbstring`, `pdo_mysql`, `openssl`, `intl`, `bcmath`, `zip`
 - Composer 2
 - Node.js 20+ and npm
 - MySQL 8 or MariaDB
 - Git
 
-> **Windows note:** XAMPP's bundled PHP is 8.2, which is too old. Use [Laravel Herd](https://herd.laravel.com) (or another PHP 8.3+ build) for PHP, and XAMPP only for MySQL. Make sure `where php` shows the new PHP first.
+> **Windows note:** XAMPP's bundled PHP is 8.2, which is too old. Use [Laravel Herd](https://herd.laravel.com) (or another PHP 8.4.1+ build) for PHP, and XAMPP only for MySQL. Make sure `where php` shows the new PHP first.
 
 `php.ini` settings for phone photos:
 
