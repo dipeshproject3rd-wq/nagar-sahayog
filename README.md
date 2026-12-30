@@ -1,6 +1,6 @@
 # Nagar Sahayog
 
-**A web-based civic complaint management system for municipalities, with automatic location detection and pothole duplicate detection.**
+**A Municipal Complaint System With Automatic Location Detection and Photo-Based Duplicate Detection**
 
 Citizens report problems such as potholes, uncollected garbage, broken streetlights and blocked drains with a photo and a map location. Municipal staff track, assign and resolve them, and every step is recorded. For potholes, the system compares the new photo with nearby open complaints to catch the same pothole being reported many times.
 
@@ -363,11 +363,13 @@ tests/                    unit and feature tests
 2. **Bootstrap / Tailwind → Tailwind CSS only**, since Tailwind 4 ships with Laravel 13.
 3. **Added Google sign-in for citizens** (Laravel Socialite) to make registration easier.
 4. **Staff accounts are created by administrators** and activated through a set-password link, instead of staff self-registering.
+5. **Title changed, with the mentor's approval (#1).** The original title promised automated pothole detection, but the system compares photos with each other to find duplicate reports and does not recognize what a photo shows. Automated pothole detection is now future work.
 
 ---
 
 ## Known limitations and future work
 
+- The system does not check whether a photo filed as a pothole really shows a pothole. A trained object-detection model could warn the citizen, suggest the right category and estimate severity, with staff able to override it.
 - Perceptual hashes work best for near-identical photos. Photos of the same pothole from very different angles may not match; local feature matching (ORB/SIFT) or image embeddings could improve recall.
 - The service area is a rectangle; a real municipal boundary polygon would be more accurate.
 - Citizens aren't notified when a complaint's status changes (email or SMS notifications).
